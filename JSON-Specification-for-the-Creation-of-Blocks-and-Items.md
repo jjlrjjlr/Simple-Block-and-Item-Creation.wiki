@@ -139,7 +139,7 @@
 
 `effects` is a list of effect objects, each containing all the properties for the effect being applied, that the player is given when consuming the item. Multiple effects can be listed.
 
-'effect_id' the string id for the effect being applied, can be any valid vanilla or modded effect (i.e. `slowness`).
+`effect_id` the string id for the effect being applied, can be any valid vanilla or modded effect (i.e. `slowness`).
 
 `duration` the duration the effect lasts for in ticks (20 ticks is equal to one second). Defaults to 1.
 
@@ -147,7 +147,7 @@
 
 `is_ambient`.
 
-'is_visible' whether or not the effect is visible.
+`is_visible` whether or not the effect is visible.
 
 `chance` the chance of this effect being applied when the item is consumed. `0.0` being never and `1.0` being always (i.e. `0.25` would be a 25% chance of the effect being applied). Defaults to `1.0`.
 
